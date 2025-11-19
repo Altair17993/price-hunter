@@ -1,0 +1,5 @@
+{
+  "name": "Amazon Price Hunter",
+  "description": "A smart assistant to track, compare, and find the best Amazon deals with unit price calculation.",
+  "requestFramePermissions": []
+}
